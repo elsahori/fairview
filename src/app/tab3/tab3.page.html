@@ -1,17 +1,25 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 3
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
-
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 3</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <div class="onboarding-container">
 
-  <app-explore-container name="Tab 3 page"></app-explore-container>
+    <div class="image-wrapper">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Fair Jobs Illustration" />
+    </div>
+
+    <div class="content-wrapper">
+      <h1 class="main-title">
+        Supportive Career <br/>
+        Community
+      </h1>
+
+      <p class="description">
+        Join a powerful community of women, mentors, and ambassadors. Attend expert-led events, ask questions, join conversations, and access helpful resources to uplift your career
+      </p>
+      <div class="footer-action">
+        <ion-button fill="clear" (click)="nextStep()">
+          <ion-icon slot="icon-only" name="arrow-forward-outline"></ion-icon>
+        </ion-button>
+      </div>
+    </div>
+
+  </div>
 </ion-content>

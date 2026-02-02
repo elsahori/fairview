@@ -1,0 +1,60 @@
+<ion-content class="ion-padding">
+  <div class="logo-container ion-text-center">
+    <div class="logo-flex">
+      <ion-icon name="eye" color="primary"></ion-icon>
+      <span class="logo-text">FairView</span>
+    </div>
+  </div>
+
+  <ion-segment [value]="segmentValue" (ionChange)="segmentChanged($event)" mode="md">
+    <ion-segment-button value="login">
+      <ion-label>Login</ion-label>
+    </ion-segment-button>
+    <ion-segment-button value="register">
+      <ion-label>Register</ion-label>
+    </ion-segment-button>
+  </ion-segment>
+
+  <div class="form-container">
+    @if (segmentValue === 'register') {
+    <ion-item lines="none" mode="md">
+      <ion-input placeholder="Name or nickname"></ion-input>
+    </ion-item>
+    }
+
+    <ion-item lines="none" mode="md">
+      <ion-input type="email" placeholder="Email"></ion-input>
+    </ion-item>
+
+    <ion-item lines="none" mode="md">
+      <ion-input type="password" placeholder="Password"></ion-input>
+    </ion-item>
+
+    @if (segmentValue === 'register') {
+    <ion-item lines="none" mode="md">
+      <ion-input type="password" placeholder="Repeat the Password"></ion-input>
+    </ion-item>
+    }
+    <ion-button expand="block" mode="ios" class="continue-btn" (click)="sendHome()">
+      Continue
+    </ion-button>
+  </div>
+
+  <div class="divider-container">
+    <div class="line"></div>
+    <span class="divider-text">or</span>
+    <div class="line"></div>
+  </div>
+
+  <div class="social-container">
+    <ion-button fill="clear" expand="block" class="social-btn apple" (click)="sendHome()">
+      <ion-icon slot="start" name="logo-apple"></ion-icon>
+      Continue with Apple
+    </ion-button>
+
+    <ion-button fill="clear" expand="block" class="social-btn google" (click)="sendHome()">
+      <ion-icon slot="start" name="logo-google"></ion-icon>
+      Continue with Google
+    </ion-button>
+  </div>
+</ion-content>

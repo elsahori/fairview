@@ -1,0 +1,59 @@
+.onboarding-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+}
+
+.image-wrapper {
+  flex: 1.2; // Gives more weight to the image area
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #ffffff;
+
+  img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+.content-wrapper {
+  flex: 1;
+  padding: 0 32px 40px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #ffffff;
+
+  .main-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+  }
+
+  .description {
+    font-size: 1.1rem;
+    color: #666666;
+    line-height: 1.5;
+    margin: 0;
+    max-width: 90%;
+  }
+}
+
+.footer-action {
+  margin-top: auto; // Pushes the button to the bottom
+  display: flex;
+  justify-content: flex-end;
+
+  ion-button {
+    --color: #6c5ce7; // Adjust to match the specific purple in your screenshot
+    --padding-end: 0;
+    font-size: 1.8rem;
+  }
+}
